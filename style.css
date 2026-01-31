@@ -1,0 +1,96 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+  color: white;
+  overflow: hidden;
+}
+
+h1 {
+  position: absolute;
+  top: 40px;
+  font-size: 2.2rem;
+}
+
+h1 span {
+  color: #7CFF7C;
+}
+
+.card {
+  background: white;
+  color: black;
+  padding: 25px;
+  border-radius: 20px;
+  text-align: center;
+  width: 300px;
+  animation: bounceIn 0.9s ease;
+}
+
+@keyframes bounceIn {
+  0% { transform: scale(0.5); opacity: 0; }
+  60% { transform: scale(1.1); }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.love-gif {
+  width: 160px;
+  animation: float 2s infinite ease-in-out;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+.question {
+  font-size: 1.2rem;
+  margin: 15px 0;
+}
+
+.buttons {
+  position: relative;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+button {
+  padding: 10px 25px;
+  font-size: 16px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.yes {
+  background: #4CAF50;
+  color: white;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.08); }
+  100% { transform: scale(1); }
+}
+
+.no {
+  background: #f44336;
+  color: white;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.highlight {
+  color: #7CFF7C;
+  display: inline-block;
+  margin-right: 6px;
+}
